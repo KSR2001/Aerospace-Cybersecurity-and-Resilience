@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you reference this research collection, please cite the relevant individual manuscript."
+title: "Aerospace Cybersecurity and Resilience"
+authors:
+  - family-names: "Singh"
+    given-names: "Kuldeep"
+    affiliation: "Independent Researcher"
+version: "1.0.0"
+keywords:
+  - Aerospace Cybersecurity
+  - Satellite Security
+  - Space Situational Awareness
+  - Artificial Intelligence
+  - Multimodal Anomaly Detection
+  - Digital Twins
+  - Orbital Dynamics
+  - Satellite Network Resilience
